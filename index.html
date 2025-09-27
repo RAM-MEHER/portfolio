@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Ram Meher — Portfolio</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+<header class="site-header">
+  <nav class="nav container">
+    <a class="logo" href="#">Ram Meher</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certs">Certifications</a></li>
+      <li><a href="#edu">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="cv-btn" onclick="location.href='mailto:rammeher354@gmail.com'">Contact</button>
+  </nav>
+</header>
+
+<main>
+  <section id="hero" class="hero">
+    <canvas id="bg-canvas"></canvas>
+    <div class="hero-inner container">
+      <h1 class="reveal">Hi — I'm <span class="name">Ram Meher</span></h1>
+      <p class="reveal delay">Third-year B.Tech CSE student. DSA enthusiast. Front-end & web developer.</p>
+     
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2 class="section-title reveal">Objective</h2>
+    <p class="reveal delay">Highly motivated Third-year B.Tech Student with a strong academic foundation and hands-on experience in Computer Science fundamentals. Proficient in Data Structures and Algorithms (DSA) and Web Development technologies.</p>
+  </section>
+
+  <section id="skills" class="section container">
+    <h2 class="section-title reveal">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h3>Languages</h3>
+        <ul>
+          <li>C, C++, Java, Python, JavaScript</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal delay">
+        <h3>Web</h3>
+        <ul>
+          <li>HTML, CSS, JavaScript, Node, Express</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal delay2">
+        <h3>Databases</h3>
+        <ul>
+          <li>SQL, MongoDB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="skill-bars">
+      <div class="skill-line reveal">
+        <label>HTML / CSS</label>
+        <div class="bar"><div class="fill" data-fill="92"></div></div>
+      </div>
+      <div class="skill-line reveal delay">
+        <label>JavaScript</label>
+        <div class="bar"><div class="fill" data-fill="85"></div></div>
+      </div>
+      <div class="skill-line reveal delay2">
+        <label>Data Structures</label>
+        <div class="bar"><div class="fill" data-fill="88"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section container">
+    <h2 class="section-title reveal">Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card reveal">
+        <h3>SGPA Calculator</h3>
+        <p>Interactive SGPA calculator using LocalStorage and responsive UI.</p>
+        <a class="proj-link" href="https://ram-meher.github.io/SGPA-Calculator/" target="_blank">View project</a>
+      </article>
+
+      <article class="project-card reveal delay">
+        <h3>Personal Portfolio</h3>
+        <p>Modern responsive portfolio featuring projects, skills and contact section.</p>
+        <a class="proj-link" href="https://ram-meher.github.io/" target="_blank">Live site</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="certs" class="section container">
+    <h2 class="section-title reveal">Certifications & Achievements</h2>
+    <ul class="reveal delay">
+      <li>Oracle Java Certification</li>
+      <li>Cisco C++ Certification</li>
+      <li>Cisco HTML, CSS Certification</li>
+      <li>MongoDB (GFG)</li>
+      <li>Cloud Computing (NPTEL)</li>
+      <li>AI Intro</li>
+      <li>1-star CodeChef; 200+ LeetCode solves; 4-star badges on HackerRank</li>
+    </ul>
+  </section>
+
+  <section id="edu" class="section container">
+    <h2 class="section-title reveal">Education</h2>
+    <p class="reveal delay">B.Tech — Computer Science and Engineering, Aditya Engineering College (2023 – 2027). CGPA: <strong>9.01</strong>.</p>
+    <p class="reveal delay2">Intermediate (MPC) — Aditya Junior College. Percentage: <strong>95.8%</strong>.</p>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2 class="section-title reveal">Contact</h2>
+    <p class="reveal">Email: <a href="mailto:rammeher354@gmail.com">rammeher354@gmail.com</a></p>
+    <p class="reveal delay">Phone: <a href="tel:+918519827589">+91 85198 27589</a></p>
+    <div class="social reveal delay2">
+      <a href="https://www.linkedin.com/in/ram-meher-4987592ab/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/RAM-MEHER" target="_blank">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <small>© <span id="year"></span> Ram Meher — Built with vanilla HTML/CSS/JS</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
